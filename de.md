@@ -7,7 +7,7 @@ title: Datenschutzerklärung – Blattwerk
 
 # Datenschutzerklärung – Blattwerk - Minimal Launcher
 
-**Stand:** 14.12.2026
+**Stand:** 15.12.2026
 
 **Blattwerk - Minimal Launcher** folgt einem strikten „Lokal-zuerst“-Prinzip: Dein Startbildschirm gehört allein dir.
 
@@ -25,15 +25,15 @@ title: Datenschutzerklärung – Blattwerk
 
 ## 3. Verwendete Berechtigungen (ausschließlich lokal)
 
-Blattwerk nutzt Berechtigungen ausschließlich für die Kernfunktionen eines Startbildschirms:
+Blattwerk greift nur auf das zu, was die Kernfunktionen eines Startbildschirms erfordern:
 
-- **Installierte Apps (`QUERY_ALL_PACKAGES`):** Wird ausschließlich lokal benötigt, um deine installierten Apps anzuzeigen, zu sortieren, zu durchsuchen und zu starten. Die Liste verlässt niemals dein Gerät.
+- **Installierte Apps (keine Berechtigung nötig):** Als Startbildschirm sieht Blattwerk die Apps, die sich auf deinem Gerät starten lassen. Diese Liste wird ausschließlich lokal genutzt, um deine Apps anzuzeigen, zu sortieren, zu durchsuchen und zu starten. Sie verlässt niemals dein Gerät.
 - **Nutzungszugriff (`PACKAGE_USAGE_STATS`, optional):** Wird nur angefragt, wenn du die Sortierung nach häufig und zuletzt genutzten Apps aktivierst. Alle Auswertungen finden ausschließlich lokal auf deinem Gerät statt.
 - **Benachrichtigungszugriff (`BIND_NOTIFICATION_LISTENER_SERVICE`, optional):** Wird nur angefragt, wenn du dezente Benachrichtigungshinweise auf dem Startbildschirm einschaltest. Blattwerk prüft dabei lediglich, welche Apps aktuell eine aktive Meldung haben; Inhalte, Texte oder Absender werden weder gelesen noch gespeichert oder übertragen.
 
 ## 4. In-App-Käufe (Google Play Billing)
 
-Das optionale **Blattwerk-Plus**-Monatsabo und der optionale einmalige Lifetime-Kauf werden ausschließlich über **Google Play** (Google Ireland Limited / Google LLC) abgewickelt. Wir erhalten dabei weder Zahlungsdaten noch Bank- oder Adressdaten. Die App fragt lokal bei Google Play lediglich den Kaufstatus ab, damit deine Freischaltung dauerhaft erhalten bleibt.
+Die optionalen Käufe von **Blattwerk Plus**, entweder als Abo oder als einmaliger Lifetime-Kauf, werden ausschließlich über **Google Play** (Google Ireland Limited / Google LLC) abgewickelt. Wir erhalten dabei weder Zahlungsdaten noch Bank- oder Adressdaten. Die App fragt lokal bei Google Play lediglich den Kaufstatus ab, damit deine Freischaltung dauerhaft erhalten bleibt.
 
 Informationen zur Datenverarbeitung durch Google findest du in der Datenschutzerklärung von Google: https://policies.google.com/privacy
 

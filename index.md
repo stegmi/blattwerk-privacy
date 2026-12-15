@@ -7,7 +7,7 @@ title: Privacy Policy – Blattwerk
 
 # Privacy Policy – Blattwerk - Minimal Launcher
 
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-15
 
 **Blattwerk - Minimal Launcher** is built with a strict local-first philosophy: your home screen belongs to you alone.
 
@@ -25,15 +25,15 @@ title: Privacy Policy – Blattwerk
 
 ## 3. Permissions Used (Strictly On-Device)
 
-Blattwerk only requests permissions required for its launcher functionality:
+Blattwerk only accesses what its launcher functionality requires:
 
-- **Installed Apps (`QUERY_ALL_PACKAGES`):** Used exclusively on your device to list, organize, search, and launch your installed apps. This list never leaves your device.
+- **Installed Apps (no permission required):** As a launcher, Blattwerk sees the apps that can be started on your device. It uses this list exclusively on your device to list, organize, search, and launch your apps. The list never leaves your device.
 - **Usage Access (`PACKAGE_USAGE_STATS`, optional):** Only requested if you opt in to usage-based sorting ("Frequent" and "Recent" apps). All usage calculations happen strictly locally on your device.
 - **Notification Access (`BIND_NOTIFICATION_LISTENER_SERVICE`, optional):** Only requested if you opt in to subtle notification cues on your home screen. Blattwerk only checks which apps currently have an active notification; notification contents, messages, and senders are never read, stored, or transmitted.
 
 ## 4. In-App Purchases (Google Play Billing)
 
-The optional **Blattwerk Plus** monthly subscription and the optional one-time lifetime purchase are processed solely by **Google Play** (Google Ireland Limited / Google LLC). We do not receive your payment details, credit card information, or billing address. Blattwerk only queries Google Play locally for your purchase status so your unlocked features remain available across reinstalls and devices.
+The optional **Blattwerk Plus** purchases, either a subscription or a one-time lifetime purchase, are processed solely by **Google Play** (Google Ireland Limited / Google LLC). We do not receive your payment details, credit card information, or billing address. Blattwerk only queries Google Play locally for your purchase status so your unlocked features remain available across reinstalls and devices.
 
 Please refer to Google's Privacy Policy for details on how Google processes payment data: https://policies.google.com/privacy
 
